@@ -1,0 +1,8 @@
+description = "Find discount codes and deals: /magpie:deals <what or which shop> [country]"
+prompt = """
+Use the voucher-magpie MCP server's search_offers tool to find current discount codes and deals for: {{args}}
+
+If a country is named, pass its two-letter code as `country`; otherwise use uk. If a cause has been chosen in this session, pass its slug as `charity`.
+
+List each offer with the shop, the saving, its terms, its end date, when it was last checked and its link (a code's reveal_link, or a deal's link).
+"""

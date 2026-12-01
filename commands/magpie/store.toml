@@ -1,0 +1,8 @@
+description = "A shop's current codes and deals, delivery, returns and discount schemes: /magpie:store <shop> [country]"
+prompt = """
+Use the voucher-magpie MCP server's get_store_offers tool for the shop: {{args}}
+
+If a country is named, pass its two-letter code as `country`; otherwise use uk. If a cause has been chosen in this session, pass its slug as `charity`.
+
+Show the shop's current offers (saving, terms, end date, last checked, link), then its delivery, returns and discount schemes where the result has them.
+"""

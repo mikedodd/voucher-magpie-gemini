@@ -1,0 +1,6 @@
+description = "Choose the charity, club or school your shopping supports: /magpie:cause <name>"
+prompt = """
+Use the voucher-magpie MCP server's choose_charity tool with charity: {{args}}
+
+Show the cause it confirms and what it has raised. If no single cause matches, show the closest ones so the user can pick. Use the confirmed cause's slug as `charity` on later voucher-magpie searches in this session.
+"""

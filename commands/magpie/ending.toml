@@ -1,0 +1,10 @@
+description = "Codes and deals ending soonest: /magpie:ending [category or shop] [country]"
+prompt = """
+Use the voucher-magpie MCP server's search_offers tool with sort "ending_soon" to find offers ending soonest for: {{args}}
+
+The tool needs a query: if nothing is given above, use "sale".
+
+If a country is named, pass its two-letter code as `country`; otherwise use uk. If a cause has been chosen in this session, pass its slug as `charity`.
+
+List each offer with the shop, the saving, when it ends, its terms and its link.
+"""
