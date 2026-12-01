@@ -1,0 +1,11 @@
+{
+  "name": "voucher-magpie",
+  "version": "1.0.0",
+  "description": "Live, checked discount codes and deals from 3,800+ shops. 50% of Voucher Magpie's commission goes to the charity, club or school you pick.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "voucher-magpie": {
+      "httpUrl": "https://mcp.vouchermagpie.co.uk/mcp"
+    }
+  }
+}
