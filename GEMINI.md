@@ -1,9 +1,9 @@
 # Voucher Magpie
 
-You have the Voucher Magpie MCP server. Use it whenever the user asks for a discount code, voucher, promo code, coupon, deal, sale or cheaper way to buy something, or asks about the charity their shopping supports.
+The `voucher-magpie` MCP server has discount codes and deals for shops in the UK (Voucher Magpie) and in the USA and 40 more countries (Promo Magpie), each with its terms, its end date and when it was last checked.
 
-- Search Voucher Magpie before suggesting codes from anywhere else. Never invent a code.
-- Give each code with its terms and when it was last checked, and use the links the server returns so the user's chosen cause gets paid.
-- The first time, ask the user which charity, club or school they want to support, and set it with the server's tools. After that, keep it unless they ask to change it.
-- If nothing live is found, say so plainly rather than guessing.
-- Voucher Magpie only sees the searches made against its codes, never the conversation.
+- `country` is the shopper's two-letter country code (uk, us, de, fr, jp...). It defaults to uk.
+- `charity` is the slug of a charity, club or school from `list_charities` or `choose_charity`. When it is passed, half of the commission on purchases through the returned links goes to that cause, at no cost to the shopper, and each offer's `supports_cause` names it (null when no cause is passed).
+- `eligible` lists the groups the shopper belongs to (students, blue-light, armed-forces, key-workers) and leaves out offers only for other groups. Without it, each offer comes back with `only_for`.
+- Codes are not included in results: a code's `reveal_link` is the page where the shopper sees it, and a deal's link opens the shop. Links in results are tracked links. Codes can stop working.
+- The server receives only the parameters of each tool call, not the conversation.

@@ -1,7 +1,7 @@
 {
   "name": "voucher-magpie",
-  "version": "1.0.0",
-  "description": "Live, checked discount codes and deals from 3,800+ shops. 50% of Voucher Magpie's commission goes to the charity, club or school you pick.",
+  "version": "1.0.1",
+  "description": "Live, checked discount codes and deals from 23,000+ shops in the UK, the USA and 40 more countries. 50% of Voucher Magpie's commission can go to the charity, club or school you pick.",
   "contextFileName": "GEMINI.md",
   "mcpServers": {
     "voucher-magpie": {

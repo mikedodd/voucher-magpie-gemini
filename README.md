@@ -1,6 +1,6 @@
 # Voucher Magpie for Gemini CLI
 
-Ask Gemini CLI for a discount code and get live, checked codes and deals from 3,800+ shops in 40+ countries. 50% of [Voucher Magpie](https://vouchermagpie.co.uk)'s commission goes to the charity, club or school you pick. Free, no account needed.
+Ask Gemini CLI for a discount code and get live, checked codes and deals from 23,000+ shops in the UK, the USA and 40 more countries. 50% of [Voucher Magpie](https://vouchermagpie.co.uk)'s commission can go to the charity, club or school you pick. Free, no account needed.
 
 ## Install
 
@@ -16,11 +16,11 @@ Then start `gemini` and ask:
 - "Plan my Black Friday shopping: a coat, some LEGO and a tent"
 - "How much has my charity raised?"
 
-The first time, it asks which cause you want to support. After that, every link it gives you supports it.
+Tell it which charity, club or school you want to support, and the links it gives you support that cause.
 
 ## What it does
 
-This extension connects Gemini CLI to the Voucher Magpie MCP server at `https://mcp.vouchermagpie.co.uk/mcp` (Streamable HTTP, no token or headers) and adds a short `GEMINI.md` so Gemini knows when to use it.
+This extension connects Gemini CLI to the Voucher Magpie MCP server at `https://mcp.vouchermagpie.co.uk/mcp` (Streamable HTTP, no token or headers) and adds a short `GEMINI.md` describing the server's parameters.
 
 ## Privacy
 
